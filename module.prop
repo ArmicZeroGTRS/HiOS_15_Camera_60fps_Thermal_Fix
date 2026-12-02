@@ -1,0 +1,6 @@
+id=hios15_camera60fps_fix
+name=HiOS 15 Camera 60fps Thermal Fix
+version=v1.0
+versionCode=1
+author=ArmicZeroGTRS
+description=Menghilangkan lag dan frame drop saat merekam video 60fps di kamera bawaan HiOS 15 dengan menonaktifkan pembatasan FPS suhu tinggi (43C SKIN/thermal_ux).

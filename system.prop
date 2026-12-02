@@ -1,0 +1,5 @@
+ro.tran_high_temperature_fps.support=0
+ro.vendor.powerhal.thermal_ux_support=0
+ro.tran_thermal_cc_support=0
+persist.vendor.powerhal.thermal_ux_temp_min=55000
+persist.vendor.powerhal.thermal_ux_temp_max=70000
